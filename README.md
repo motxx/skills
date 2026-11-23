@@ -7,6 +7,7 @@
 | スキル | 内容 |
 | --- | --- |
 | [state-transition-verification](skills/state-transition-verification/SKILL.md) | 状態遷移が入る処理のロジックを、Python での全探索または TLA+ で形式証明する。実装とコードレビューの両方で使う |
+| [read-for-task](skills/read-for-task/SKILL.md) | 実装やレビューの前に読む仕様・資料について、最初に開く節と読み終える目安を示し、原文に照らした問題で理解を確かめる。原文を読むのは利用者自身 |
 | [grilling](skills/grilling/SKILL.md) | 計画や判断について、利用者に質問を重ねて前提を明らかにする。mattpocock/skills の `grilling` と同じもの（下の「ライセンスと出典」を参照） |
 
 ## 導入
