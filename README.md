@@ -6,7 +6,7 @@
 
 | スキル | 内容 |
 | --- | --- |
-| [state-transition-verification](skills/state-transition-verification/SKILL.md) | 状態遷移が入る処理のロジックを、Python での全探索または TLA+ で形式証明する。実装とコードレビューの両方で使う |
+| [state-transition-verification](skills/state-transition-verification/SKILL.md) | 並行更新や再試行で業務ルールが破れないか、実装時とレビュー時に Python または TLA+ で有限モデルを全探索する |
 | [read-for-task](skills/read-for-task/SKILL.md) | 実装やレビューの前に読む仕様・資料について、最初に開く節と読み終える目安を示し、原文に照らした問題で理解を確かめる。原文を読むのは利用者自身 |
 | [grilling](skills/grilling/SKILL.md) | 計画や判断について、利用者に質問を重ねて前提を明らかにする。mattpocock/skills の `grilling` と同じもの（下の「ライセンスと出典」を参照） |
 
@@ -20,7 +20,7 @@ npx skills@latest add motxx/skills
 
 ## 前提
 
-- `state-transition-verification` は、仕様にない前提を利用者に質問するときに `grilling` スキルを呼びます。両方を導入してください。
+- `state-transition-verification` は単独で使えます。仕様にない前提を質問するとき、導入済みなら `grilling` を使います。
 - Python の全探索には Python 3 が必要です。TLA+ を使う場合は Java と `tla2tools.jar` が必要です。
 
 ## ライセンスと出典
