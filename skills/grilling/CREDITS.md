@@ -6,4 +6,4 @@
 - 取得時のコミット: `abeeaf95660ba9e8b7c753eb38f441ca707a8823`
 - ライセンス: MIT（Copyright (c) 2026 Matt Pocock）。全文はリポジトリ直下の `LICENSE` にあります。
 
-`state-transition-verification` で仕様の前提を質問する際にも使えるよう、同梱しています。最新版は取得元を参照してください。
+最新版は取得元を参照してください。
