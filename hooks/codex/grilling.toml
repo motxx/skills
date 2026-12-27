@@ -1,0 +1,5 @@
+[[hooks.UserPromptSubmit]]
+[[hooks.UserPromptSubmit.hooks]]
+type = "command"
+command = "/usr/bin/printf %s '作業を依頼された場合は、着手前に必ず grilling スキルを読み、その手順に従う。単発の事実確認には直接答える。'"
+timeout = 5

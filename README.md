@@ -19,6 +19,14 @@ npx skills@latest add motxx/skills
 
 手作業で入れる場合は、`skills/<スキル名>/` を、プロジェクトの `.claude/skills/` または `~/.claude/skills/` にコピーします。
 
+### Codex で作業前に grilling を使う（任意）
+
+作業依頼のたびに `grilling` を使い、単発の事実確認には直接答えてほしい場合に設定します。`/usr/bin/printf` が使える環境が対象です。
+
+1. Codex で `grilling` を使えるようにします。ユーザー全体に設定する場合は、スキルもグローバルに導入してください。
+2. [grilling.toml](hooks/codex/grilling.toml) の内容を `~/.codex/config.toml` に一度だけ追記します。
+3. Codex の「Settings → Hooks」または CLI の `/hooks` で、追加した `UserPromptSubmit` の内容を確認して承認します。
+
 ## ライセンスと出典
 
 MIT ライセンスです。[mattpocock/skills](https://github.com/mattpocock/skills) と [mathbullet/skills](https://github.com/mathbullet/skills) のライセンスを引き継いでいます。全文は [LICENSE](LICENSE) にあります。
