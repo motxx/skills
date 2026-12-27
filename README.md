@@ -13,6 +13,7 @@
 | [write-a-skill](skills/write-a-skill/SKILL.md) | Codex スキルを作成・更新し、実際の依頼例で動作を確認する |
 | [write-issue-description](skills/write-issue-description/SKILL.md) | 目的と対応範囲を整理し、GitHub Issue の本文を書く |
 | [write-pr-description](skills/write-pr-description/SKILL.md) | 差分とコミット履歴をもとに PR のタイトルと本文を書く |
+| [write-pomo](skills/write-pomo/SKILL.md) | 障害や未遂事例の記録からポストモーテムを書く |
 
 ## 導入
 
