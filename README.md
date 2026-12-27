@@ -12,6 +12,7 @@
 | [ja-text-communication](skills/ja-text-communication/SKILL.md) | 日本語で文章を書くときの規範（用語の導入、訳語、根拠の示し方、作業報告など）。mathbullet/skills の `ja-text-communication` と同じもの（下の「ライセンスと出典」を参照） |
 | [write-a-skill](skills/write-a-skill/SKILL.md) | Codex スキルを作成・更新し、実際の依頼例で動作を確認する |
 | [write-issue-description](skills/write-issue-description/SKILL.md) | 目的と対応範囲を整理し、GitHub Issue の本文を書く |
+| [write-pr-description](skills/write-pr-description/SKILL.md) | 差分とコミット履歴をもとに PR のタイトルと本文を書く |
 
 ## 導入
 
