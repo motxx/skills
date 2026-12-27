@@ -34,6 +34,6 @@ npx skills@latest add motxx/skills
 
 MIT ライセンスです。[mattpocock/skills](https://github.com/mattpocock/skills) と [mathbullet/skills](https://github.com/mathbullet/skills) のライセンスを引き継いでいます。全文は [LICENSE](LICENSE) にあります。
 
-`skills/grilling/` は、mattpocock/skills の `grilling` をもとに、Codex の質問 UI での選択肢の提示と回答待ちの手順を追加しています。原作の著作権は Matt Pocock 氏にあります。取得元と取得時のコミットは [skills/grilling/CREDITS.md](skills/grilling/CREDITS.md) に記載しています。
+`skills/grilling/` は、mattpocock/skills の `grilling` をもとに、Codex の質問 UI での選択肢の提示と回答待ちの手順に加え、推奨案を見直すときの判断基準を追加しています。原作の著作権は Matt Pocock 氏にあります。取得元と取得時のコミットは [skills/grilling/CREDITS.md](skills/grilling/CREDITS.md) に記載しています。
 
 `skills/ja-text-communication/` は、mathbullet/skills の `ja-text-communication` をもとに、プロジェクトの用語を優先するよう翻訳・表記の規則を変更しています。原作の著作権は mathbullet 氏にあります。取得元と取得時のコミットは [skills/ja-text-communication/CREDITS.md](skills/ja-text-communication/CREDITS.md) に記載しています。

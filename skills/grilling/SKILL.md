@@ -28,6 +28,8 @@ When the question UI is unavailable, ask in chat. For questions with a recommend
 ➡️ <your recommended answer>
 ```
 
+A question about an option does not by itself express a preference for it. Reassess the options against the same criteria. If you change your recommendation, identify the new fact, the priority the user explicitly stated, or the oversight in your earlier reasoning, and explain why it changes the outcome.
+
 Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
 
 Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
