@@ -10,6 +10,7 @@
 | [read-for-task](skills/read-for-task/SKILL.md) | 実装やレビューの前に読む仕様・資料について、最初に開く節と読み終える目安を示し、原文に照らした問題で理解を確かめる。原文を読むのは利用者自身 |
 | [grilling](skills/grilling/SKILL.md) | 計画や判断について、利用者に質問を重ねて前提を明らかにする。Codex では質問 UI を優先する |
 | [ja-text-communication](skills/ja-text-communication/SKILL.md) | 日本語で文章を書くときの規範（用語の導入、訳語、根拠の示し方、作業報告など）。mathbullet/skills の `ja-text-communication` と同じもの（下の「ライセンスと出典」を参照） |
+| [write-a-skill](skills/write-a-skill/SKILL.md) | Codex スキルを作成・更新し、実際の依頼例で動作を確認する |
 
 ## 導入
 
