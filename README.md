@@ -15,6 +15,7 @@
 | [write-pr-description](skills/write-pr-description/SKILL.md) | 差分とコミット履歴をもとに PR のタイトルと本文を書く |
 | [write-pomo](skills/write-pomo/SKILL.md) | 障害や未遂事例の記録からポストモーテムを書く |
 | [my-open-work](skills/my-open-work/SKILL.md) | 自分の PR、レビュー依頼、担当 Issue を確認し、次の作業を選ぶ |
+| [implement-and-review](skills/implement-and-review/SKILL.md) | 実装から独立レビュー、Draft PR 作成、セルフレビューまで進める |
 
 ## 導入
 

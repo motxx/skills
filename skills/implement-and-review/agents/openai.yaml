@@ -1,0 +1,7 @@
+interface:
+  display_name: "実装とセルフレビュー"
+  short_description: "独立レビューを経て Draft PR を作り、採用した修正だけを反映する"
+  default_prompt: "$implement-and-review で依頼内容を実装・検証し、独立レビューとコミット整理を経て push し、Draft PR を作成してください。"
+
+policy:
+  allow_implicit_invocation: false
