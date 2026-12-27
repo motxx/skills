@@ -1,4 +1,0 @@
-interface:
-  display_name: "PoMo の下書き"
-  short_description: "SlackやPRから事象ごとに根拠と未確認事項を整理する"
-  default_prompt: "$write-pomo でこのスレッドから調査中のPoMoを下書きして。"

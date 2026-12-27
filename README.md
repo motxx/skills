@@ -11,11 +11,8 @@
 | [grilling](skills/grilling/SKILL.md) | 計画や判断について、利用者に質問を重ねて前提を明らかにする。Codex では質問 UI を優先する |
 | [ja-text-communication](skills/ja-text-communication/SKILL.md) | 日本語で文章を書くときの規範（用語の導入、訳語、根拠の示し方、作業報告など）。mathbullet/skills の `ja-text-communication` と同じもの（下の「ライセンスと出典」を参照） |
 | [write-a-skill](skills/write-a-skill/SKILL.md) | Codex スキルを作成・更新し、実際の依頼例で動作を確認する |
-| [write-issue-description](skills/write-issue-description/SKILL.md) | 目的と対応範囲を整理し、GitHub Issue の本文を書く |
 | [write-pr-description](skills/write-pr-description/SKILL.md) | 差分とコミット履歴をもとに PR のタイトルと本文を書く |
-| [write-pomo](skills/write-pomo/SKILL.md) | 障害や未遂事例の記録からポストモーテムを書く |
 | [my-open-work](skills/my-open-work/SKILL.md) | 自分の PR、レビュー依頼、担当 Issue を確認し、次の作業を選ぶ |
-| [implement-and-review](skills/implement-and-review/SKILL.md) | 実装から独立レビュー、Draft PR 作成、セルフレビューまで進める |
 
 ## 導入
 
